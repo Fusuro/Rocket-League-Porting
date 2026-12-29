@@ -12,7 +12,7 @@ files allow, with a 3D preview of each. Exports for Octane in Blender and for Ci
 | Rocket League | Steam or Epic, found automatically or chosen by hand |
 | Blender 5.x | needed for every export. Tested with 5.3.1. A copy in `tools/blender` is used when present |
 | Internet, for the decryption keys | the key and name lists of [Toga-Files](https://github.com/ShinyEmii/Toga-Files) are downloaded at most once a day. Without a connection the last copy is used |
-| Oodle library (`oo2core*.dll`) | needed to read the game's shaders. Taken from an installed Unreal Engine 5 (Epic Games Launcher), from `tools`, or from the file named in the environment variable `RLPORT_OODLE`. It is proprietary, so it is not included |
+| Oodle library (`oo2core*.dll`) | needed to read the game's shaders. Taken from an installed Unreal Engine 5 (Epic Games Launcher), from `tools`, or from the file named in the environment variable `RLPORT_OODLE`.  
 
 Without Oodle the program still works, but materials are guessed from texture
 names instead of coming from the game's shaders, and look clearly worse.
@@ -191,12 +191,8 @@ The tests in `test_game.py` and `test_items.py` need the game and Blender, and a
 
 ## Credits
 
-Developed and tested by Fusuro2K. Decryption repositories by Emii. This program is free of use. Any questions,
+Developed and tested by Fusuro2K. Decryption repositories by ShinyEmii https://github.com/ShinyEmii. This program is free of use. Any questions,
 contact Fusuro2K on Discord.
-
-The interface is designed for the font TT Lakes Neue. The copy in `assets/fonts` is a trial version, which may not
-be passed on, so the ZIP leaves it out and the program uses Bahnschrift or Segoe UI instead. To use it, put the
-font files in `assets/fonts`.
 
 The arenas and items are the work of Psyonix and its partners. Extract them for personal use, and check their terms
 before publishing anything made with them.
