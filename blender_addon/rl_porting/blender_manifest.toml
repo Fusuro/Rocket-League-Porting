@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "rl_porting"
+version = "0.3.0"
+name = "Rocket League Porting"
+tagline = "Import Rocket League arenas, cars, boosts and effects"
+maintainer = "Rocket League Porting Tool"
+type = "add-on"
+license = ["SPDX:GPL-3.0-or-later"]
+blender_version_min = "5.0.0"
+tags = ["Import-Export", "Scene"]
+
+[permissions]
+files = "Read exported scenes and write the reflection images"
+network = "Local link with the desktop app, on this computer only"
