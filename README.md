@@ -19,6 +19,8 @@ names instead of coming from the game's shaders, and look clearly worse.
 
 ## Start
 
+Extract `Rocket League Porting.zip`.
+
 Double-click `Rocket League Porting.exe`. It needs the folders next to it (`runtime`,
 `rlport`, `blender_addon`), so keep them together. Python does not have to be installed.
 The program is not signed, so Windows may ask before the first start: *More info*, *Run anyway*.
