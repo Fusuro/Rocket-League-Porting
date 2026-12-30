@@ -4,6 +4,8 @@ Reads the Rocket League files installed on this PC and rebuilds arenas, vehicles
 trails, balls, goal explosions and Rumble powers in Blender, as close to the in-game look as the
 files allow, with a 3D preview of each. Exports for Octane in Blender and for Cinema 4D are included. The game folder is only read, never changed.
 
+This program was **VIBECODED**, use with caution.
+
 ## Requirements
 
 | | |
