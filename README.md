@@ -1,10 +1,6 @@
-# Rocket League Porting Tool
+# Rocket League Porting V3
 
-Reads the Rocket League files installed on this PC and rebuilds arenas, vehicles, boost
-trails, balls, goal explosions and Rumble powers in Blender, as close to the in-game look as the
-files allow, with a 3D preview of each. Exports for Octane in Blender and for Cinema 4D are included. The game folder is only read, never changed.
-
-This program was **VIBECODED**, use with caution.
+This program was **VIBECODED** and is currently still being tested, use with caution.
 
 **IMPORTANT** 
 Unfortunately Oodle library (`oo2core*.dll`) is proprietary and cannot be shared on GitHub but it is NECESSARY to read the games shaders correctly.
