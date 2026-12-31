@@ -6,6 +6,12 @@ files allow, with a 3D preview of each. Exports for Octane in Blender and for Ci
 
 This program was **VIBECODED**, use with caution.
 
+**IMPORTANT** 
+Unfortunately Oodle library (`oo2core*.dll`) is proprietary and cannot be shared on GitHub.
+
+Join the Rocket League Skins Wiki discord to download the oodle file: https://discord.gg/CYb3Wdd
+it can be found in the #rl-porting-master channel
+
 ## Requirements
 
 | | |
@@ -14,7 +20,7 @@ This program was **VIBECODED**, use with caution.
 | Rocket League | Steam or Epic, found automatically or chosen by hand |
 | Blender 5.x | needed for every export. Tested with 5.3.1. A copy in `tools/blender` is used when present |
 | Internet, for the decryption keys | the key and name lists of [Toga-Files](https://github.com/ShinyEmii/Toga-Files) are downloaded at most once a day. Without a connection the last copy is used |
-| Oodle library (`oo2core*.dll`) | needed to read the game's shaders. Taken from an installed Unreal Engine 5 (Epic Games Launcher), from `tools`, or from the file named in the environment variable `RLPORT_OODLE`.  
+| Oodle library (`oo2core*.dll`) | needed to read the game's shaders.   
 
 Without Oodle the program still works, but materials are guessed from texture
 names instead of coming from the game's shaders, and look clearly worse.
