@@ -7,10 +7,19 @@ files allow, with a 3D preview of each. Exports for Octane in Blender and for Ci
 This program was **VIBECODED**, use with caution.
 
 **IMPORTANT** 
-Unfortunately Oodle library (`oo2core*.dll`) is proprietary and cannot be shared on GitHub.
+Unfortunately Oodle library (`oo2core*.dll`) is proprietary and cannot be shared on GitHub but it is NECESSARY to read the games shaders correctly.
 
+How to get the (`oo2core*.dll`) file
+Easy way:
 Join the Rocket League Skins Wiki discord to download the oodle file: https://discord.gg/CYb3Wdd
 it can be found in the #rl-porting-master channel
+
+Hard way:
+The (`oo2core*.dll`) file can be obtained by downloading Unreal Engine and can be found in its install location:
+C:\UE_5.9\Engine\Source\Programs\Shared\EpicGames.Oodle\2.9.10\runtimes\win-x64\native
+^ this is the default installation route but it changes depending on where you install Unreal Engine
+
+Once acquired, simply create a folder inside Rocket League Porting folder, name it "tools" and place (`oo2core*.dll`) file inside
 
 ## Requirements
 
