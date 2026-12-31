@@ -12,8 +12,8 @@ it can be found in the #rl-porting-master channel
 
 Hard way:
 The (`oo2core*.dll`) file can be obtained by downloading Unreal Engine and can be found in its install location:
-C:\UE_5.9\Engine\Source\Programs\Shared\EpicGames.Oodle\2.9.10\runtimes\win-x64\native
-^ this is the default installation route but it changes depending on where you install Unreal Engine
+(`C:\UE_5.9\Engine\Source\Programs\Shared\EpicGames.Oodle\2.9.10\runtimes\win-x64\native`)
+this is the default installation route but it changes depending on where you install Unreal Engine
 
 Once acquired, simply create a folder inside Rocket League Porting folder, name it "tools" and place (`oo2core*.dll`) file inside
 
